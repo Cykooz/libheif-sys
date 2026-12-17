@@ -36,3 +36,11 @@ fn get_version() -> &'static str {
         "1.23"
     }
 }
+
+#[cfg(all(feature = "v1_19", not(feature = "use-bindgen")))]
+#[test]
+fn check_security_limits_version_constant_exists() {
+    const {
+        assert!(lh::SECURITY_LIMITS_VERSION > 0);
+    }
+}

@@ -636,6 +636,10 @@ unsafe extern "C" {
     #[doc = " If the maximum threads number is set to 0, the image tiles are decoded in the main thread.\n This is different from setting it to 1, which will generate a single background thread to decode the tiles.\n Note that this setting only affects libheif itself. The codecs itself may still use multi-threaded decoding.\n You can use it, for example, in cases where you are decoding several images in parallel anyway you thus want\n to minimize parallelism in each decoder."]
     pub fn heif_context_set_max_decoding_threads(ctx: *mut heif_context, max_threads: libc::c_int);
 }
+
+// This constant is not from libheif. It was added specifically for this crate.
+pub const SECURITY_LIMITS_VERSION: u8 = 1;
+
 #[doc = " If you set a limit to 0, the limit is disabled."]
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]

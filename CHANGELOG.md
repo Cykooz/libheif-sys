@@ -1,5 +1,12 @@
 # Change Log
 
+## [Unreleased] - ReleaseDate
+
+### Added
+
+- Added `SECURITY_LIMITS_VERSION` constant that contains version of
+  ``heif_security_limits`` struct supported by the crate (v1_19+).
+
 ## [5.3.2] - 2026-11-20
 
 ### Fixes

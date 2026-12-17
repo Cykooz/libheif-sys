@@ -1283,6 +1283,10 @@ unsafe extern "C" {
     #[doc = " Release an array of entity groups returned by heif_context_get_entity_groups()."]
     pub fn heif_entity_groups_release(arg1: *mut heif_entity_group, num_groups: libc::c_int);
 }
+
+// This constant is not from libheif. It was added specifically for this crate.
+pub const SECURITY_LIMITS_VERSION: u8 = 2;
+
 #[doc = " If you set a limit to 0, the limit is disabled."]
 #[repr(C)]
 #[derive(Debug, Copy, Clone)]
