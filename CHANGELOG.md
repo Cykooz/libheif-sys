@@ -1,6 +1,6 @@
 # Change Log
 
-## [Unreleased] - ReleaseDate
+## [5.4.0] - 2026-12-18
 
 ### Added
 
